@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-label="Lambang Kementerian Pertanian Republik Indonesia">
+  <defs>
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E6B31"/>
+      <stop offset="55%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#0C381E"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Gold Pentagon Shield -->
+  <path d="M120 10 L218 46 L204 166 C198 206 164 234 120 250 C76 234 42 206 36 166 L22 46 Z"
+        fill="url(#goldGrad)"/>
+
+  <!-- Inner Deep Green Pentagon Shield -->
+  <path d="M120 19 L209 52 L196 164 C191 199 160 225 120 240 C80 225 49 199 44 164 L31 52 Z"
+        fill="url(#shieldBg)"/>
+
+  <!-- Fine Inner Gold Trim -->
+  <path d="M120 26 L202 57 L190 162 C185 194 157 217 120 232 C83 217 55 194 50 162 L38 57 Z"
+        fill="none" stroke="#FACC15" stroke-width="1.8" stroke-opacity="0.75"/>
+
+  <!-- Top Star (Pancasila / Ketuhanan YME) -->
+  <polygon points="120,38 124,49 136,49 126,56 130,68 120,61 110,68 114,56 104,49 116,49"
+           fill="url(#goldGrad)"/>
+
+  <!-- Irrigation Water Waves at Bottom -->
+  <path d="M62 178 Q82 168 102 178 T142 178 T178 178 L173 190 Q152 199 120 209 Q88 199 67 190 Z"
+        fill="#0EA5E9" fill-opacity="0.28"/>
+  <path d="M64 176 Q82 168 100 176 T136 176 T176 176"
+        fill="none" stroke="#7DD3FC" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M72 186 Q92 179 112 186 T168 186"
+        fill="none" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Central Sprout & Rice Terraces (Lahan & Irigasi Pertanian) -->
+  <path d="M120 172 L120 96" stroke="#86EFAC" stroke-width="4" stroke-linecap="round"/>
+  <!-- Left Leaf -->
+  <path d="M120 140 C95 135 84 114 90 95 C107 98 119 113 120 140 Z"
+        fill="url(#leafGrad)" stroke="#DCFCE7" stroke-width="1.2"/>
+  <!-- Right Leaf -->
+  <path d="M120 132 C145 127 156 106 150 87 C133 90 121 105 120 132 Z"
+        fill="url(#leafGrad)" stroke="#DCFCE7" stroke-width="1.2"/>
+  <!-- Center Bud / Crown -->
+  <path d="M120 112 C110 96 112 80 120 71 C128 80 130 96 120 112 Z"
+        fill="#FDE047" stroke="#FEF9C3" stroke-width="1"/>
+
+  <!-- Left Golden Rice Stalk (Padi) -->
+  <path d="M112 196 C75 184 56 146 58 96" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#FACC15" stroke="#A16207" stroke-width="0.6">
+    <ellipse cx="55" cy="96" rx="4.5" ry="9" transform="rotate(-20 55 96)"/>
+    <ellipse cx="64" cy="103" rx="4.5" ry="9" transform="rotate(28 64 103)"/>
+    <ellipse cx="53" cy="113" rx="4.5" ry="9" transform="rotate(-25 53 113)"/>
+    <ellipse cx="65" cy="120" rx="4.5" ry="9" transform="rotate(25 65 120)"/>
+    <ellipse cx="56" cy="131" rx="4.5" ry="9" transform="rotate(-30 56 131)"/>
+    <ellipse cx="69" cy="137" rx="4.5" ry="9" transform="rotate(22 69 137)"/>
+    <ellipse cx="62" cy="148" rx="4.5" ry="9" transform="rotate(-35 62 148)"/>
+    <ellipse cx="76" cy="153" rx="4.5" ry="9" transform="rotate(18 76 153)"/>
+    <ellipse cx="72" cy="164" rx="4.5" ry="9" transform="rotate(-40 72 164)"/>
+    <ellipse cx="86" cy="168" rx="4.5" ry="9" transform="rotate(14 86 168)"/>
+  </g>
+
+  <!-- Right Cotton Stalk (Kapas) -->
+  <path d="M128 196 C165 184 184 146 182 96" fill="none" stroke="#86EFAC" stroke-width="3" stroke-linecap="round"/>
+  <g>
+    <circle cx="183" cy="96" r="6.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+    <circle cx="184" cy="115" r="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+    <circle cx="181" cy="134" r="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+    <circle cx="174" cy="152" r="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+    <circle cx="163" cy="168" r="6.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+  </g>
+
+  <!-- Ribbon Banner -->
+  <path d="M58 198 Q120 218 182 198 L175 216 Q120 234 65 216 Z"
+        fill="url(#goldGrad)" stroke="#713F12" stroke-width="1"/>
+  <text x="120" y="216" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#14532D" letter-spacing="0.8">KEMENTAN RI</text>
+</svg>
